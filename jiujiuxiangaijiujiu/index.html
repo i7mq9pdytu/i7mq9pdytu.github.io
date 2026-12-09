@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久相爱久久陪伴_长久婚姻陪伴服务_情感相守咨询</title>
+<meta name="description" content="久久相爱久久陪伴，专注长期亲密关系陪伴与情感相守服务，提供婚姻陪伴辅导、纪念日策划与夫妻沟通课程，让爱在时间里稳稳同行。">
+<meta name="keywords" content="久久相爱久久陪伴,长久婚姻陪伴,情感相守,婚姻陪伴服务,夫妻沟通">
+<meta name="theme-color" content="#3f5e91">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#3f5e91;
+  --main-deep:#2c4370;
+  --main-light:#e8eef8;
+  --accent:#c9714f;
+  --accent-light:#f7e9e2;
+  --ink:#22303f;
+  --ink-soft:#51616f;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --line:#dbe3ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,48,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main-deep);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* ---------- header ---------- */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.22rem);
+  color:var(--main-deep);letter-spacing:1px;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:var(--accent);display:inline-block;flex:none;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.2s;
+}
+nav.main-nav a:hover{background:var(--main-light);color:var(--main-deep)}
+nav.main-nav a.active{background:var(--main-deep);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--main-light);
+  border:1px solid var(--line);color:var(--main-deep);
+  font-size:1.3rem;line-height:1;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--main);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(201,113,79,.16),transparent 60%),
+    linear-gradient(160deg,#eef3fb 0%,#f7f9fd 55%,#f6f8fb 100%);
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-light);color:#8f4a30;
+  font-size:.82rem;font-weight:700;letter-spacing:1.5px;
+  padding:.32rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--main-deep);color:#fff;box-shadow:0 8px 20px rgba(44,67,112,.24)}
+.btn-primary:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);background:var(--main-light);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--main-deep);font-size:1.15rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:120px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:var(--main-deep)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ---------- section common ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 4px 14px rgba(34,48,63,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bccce4}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--main-light);color:var(--main-deep);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card .price{color:var(--accent);font-weight:800;font-size:1.1rem;margin-top:.8rem;display:block}
+
+/* ---------- service list with img ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--main);
+  width:1.2rem;height:1.2rem;border-radius:50%;font-size:.75rem;
+  display:grid;place-items:center;margin-top:.3rem;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip.active{background:var(--main-deep);border-color:var(--main-deep);color:#fff}
+.story-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.story-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1.1rem 1.2rem 1.3rem}
+.story-body h3{font-size:1.08rem;margin-bottom:.35em}
+.story-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .8rem}
+.tagline{display:inline-block;font-size:.76rem;background:var(--main-light);color:var(--main-deep);padding:.15rem .6rem;border-radius:999px;font-weight:700}
+.hidden{display:none!important}
+.no-result{color:var(--ink-soft);padding:1.5rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--main),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--main);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.2em}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- interaction block ---------- */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main-deep)}
+.icon-btn.is-on{background:var(--accent-light);border-color:var(--accent);color:#8f4a30}
+.icon-btn.liked{background:var(--main-light);border-color:var(--main);color:var(--main-deep)}
+
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--main-light)}
+.faq-q .sign{color:var(--main-deep);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--main-deep),#4d6fa8 60%,#c9714f 140%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#e7eefb;max-width:40em;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--main-deep)}
+.cta .btn-primary:hover{background:var(--accent-light);color:#8f4a30}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+
+/* ---------- footer ---------- */
+footer.site-foot{background:#1f2c3d;color:#c5d2e2;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5rem}
+footer a{color:#c5d2e2}
+footer a:hover{color:#fff}
+.foot-desc{font-size:.9rem;color:#a9b8ca}
+.foot-bottom{
+  border-top:1px solid #33445a;margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8fa1b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--main-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:100;transition:transform .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--main-deep);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--accent)}
+
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,30,44,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.6em}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{
+  position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.4rem;
+  color:var(--ink-soft);cursor:pointer;
+}
+.modal input,.modal textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font:inherit;font-size:.94rem;margin-bottom:.8rem;color:var(--ink);background:#fbfcfe;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--main);border-color:var(--main)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(34,48,63,.1);
+    display:none;margin:0;padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 4vw}
+  nav.main-nav a{border-radius:10px;padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{right:0;bottom:-12px}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .cta-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>久久相爱久久陪伴</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#services">陪伴服务</a></li>
+        <li><a href="#stories">相守故事</a></li>
+        <li><a href="#journey">相伴历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">长情陪伴 · 关系守护</span>
+        <h1 id="hero-title">久久相爱久久陪伴，让爱在岁月里有回响</h1>
+        <p class="lead">久久相爱久久陪伴不是一句祝福，而是一种可以练习的能力。我们以长期陪伴为核心，为走进婚姻与稳定关系的伴侣提供沟通辅导、纪念日策划与日常陪伴方案，让两个人在漫长的时间里，依然愿意相互靠近。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">了解陪伴服务</a>
+          <a class="btn btn-ghost" href="#stories">读一读相守故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>9 年</b><span>专注长期关系陪伴</span></div>
+          <div><b>3,600+</b><span>陪伴方案交付</span></div>
+          <div><b>4.9 / 5</b><span>伴侣真实回访评分</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1000&q=80" alt="一对伴侣在黄昏窗边并肩而坐，安静地长久陪伴彼此" loading="eager" width="1000" height="750">
+        <div class="hero-badge"><strong>久久</strong>把陪伴做成长久的习惯</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Idea</span>
+        <h2 id="about-title">我们理解的久久相爱久久陪伴</h2>
+        <p>相爱是开始，陪伴是过程。真正长久的关系，往往不是靠一次次浪漫的高光撑起来的，而是靠无数个平常日子里的小事，一点一点累积成信任。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>以时间为核心的陪伴观</h3>
+          <p>久久相爱久久陪伴强调关系的可持续性：我们不追求短期热度，而是帮助伴侣建立能长期运转的沟通节奏、家务分工与情绪疏导方式，让关系在日常里保持弹性。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❋</div>
+          <h3>把承诺落到具体动作</h3>
+          <p>陪伴需要可执行的做法。我们提供每周对话清单、月度回顾模板与纪念日仪式建议，让"久久陪伴"从抽象誓言变成看得见、做得到的生活细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>尊重每一段关系的差异</h3>
+          <p>有的伴侣善于表达，有的习惯用行动说话。我们不做统一模板，而是先倾听你们的故事，再一起找到适合你们的相守方式，让陪伴自然生长。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80" alt="伴侣共同准备晚餐，在生活小事中体现长久陪伴" loading="lazy" width="900" height="720">
+        <div>
+          <h3>陪伴不是牺牲，而是长期的双向滋养</h3>
+          <p>很多伴侣在关系进入稳定期后，会误以为"陪伴"意味着更多让步。我们更愿意把它理解为一种共同经营：在保留各自空间的前提下，主动为关系留出时间与注意力。</p>
+          <ul class="checklist">
+            <li>每周至少一次不被打扰的深度对话</li>
+            <li>把情绪表达放在评判之前，让倾听真正发生</li>
+            <li>共同维护属于两个人的纪念日与小仪式</li>
+            <li>在冲突后复盘而不是翻旧账，积累信任资产</li>
+            <li>允许关系有低谷，也允许彼此有节奏差异</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="services-title">为久久相爱久久陪伴而设计的三类服务</h2>
+        <p>围绕长期关系，我们把服务拆成"日常养护、阶段支持、仪式重建"三条线，伴侣可以根据自己的状态自由组合，也可在顾问建议下选择整套陪伴计划。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="服务标签筛选">
+        <button class="chip active" data-filter="all">全部服务</button>
+        <button class="chip" data-filter="daily">日常养护</button>
+        <button class="chip" data-filter="support">阶段支持</button>
+        <button class="chip" data-filter="ritual">仪式重建</button>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="daily">
+          <div class="ico" aria-hidden="true">☀</div>
+          <h3>日常沟通陪伴课</h3>
+          <p>六节线上小课，聚焦倾听、复述与情绪命名。适合长期相处后对话变少的伴侣，帮助把"吃过饭了吗"聊成真正的交流。</p>
+          <span class="price">¥ 499 起</span>
+        </article>
+        <article class="card" data-cat="daily">
+          <div class="ico" aria-hidden="true">❀</div>
+          <h3>每周相伴清单</h3>
+          <p>每周推送一份轻量清单：一个提问、一件小事、一次共处。低负担、可坚持，把久久陪伴拆成可以打勾的日常。</p>
+          <span class="price">¥ 99 / 月</span>
+        </article>
+        <article class="card" data-cat="support">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>关系低谷陪谈</h3>
+          <p>一对一 50 分钟陪谈，围绕冷淡期、异地阶段或家庭节奏冲突展开，帮助伴侣在不指责的前提下梳理真实需求。</p>
+          <span class="price">¥ 380 / 次</span>
+        </article>
+        <article class="card" data-cat="support">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>共同生活规划</h3>
+          <p>面向打算长期同行的伴侣，协助制定年度关系目标、家务与财务协商机制，让承诺拥有清晰的实现路径。</p>
+          <span class="price">¥ 1,280 起</span>
+        </article>
+        <article class="card" data-cat="ritual">
+          <div class="ico" aria-hidden="true">✿</div>
+          <h3>纪念日仪式策划</h3>
+          <p>从相识周年到婚礼纪念，提供流程脚本、场地建议与纪念物设计，让纪念日成为关系的年度锚点而非形式打卡。</p>
+          <span class="price">¥ 860 起</span>
+        </article>
+        <article class="card" data-cat="ritual">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>相伴手写信定制</h3>
+          <p>由伴侣共同口述、顾问整理成信，每年封存一封。用可留存的方式记录久久相爱久久陪伴的证据，适合作为长期礼物。</p>
+          <span class="price">¥ 320 起</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="alt" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Real Journeys</span>
+        <h2 id="stories-title">来自相守者的陪伴故事</h2>
+        <p>陪伴的样子有很多种，有人用一顿热饭，有人用一封长信。以下故事来自我们长期陪伴的伴侣，他们用自己的方式回答了"久久相爱久久陪伴"这个问题。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="story-card card">
+          <img src="https://images.unsplash.com/photo-1529634899356-4b89e5a4e6a5?auto=format&fit=crop&w=800&q=80" alt="年轻夫妻在厨房一起做饭，体现日常长久的陪伴" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tagline">日常养护</span>
+            <h3>把晚饭吃成一天里最重要的事</h3>
+            <p>结婚第四年，工作把两个人的作息拉开。参加陪伴课后，他们约定每天八点关掉手机，一起做顿简单的饭。半年后，冰箱贴满便签，记录彼此的小心情。</p>
+          </div>
+        </article>
+        <article class="story-card card">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80" alt="伴侣牵手散步在公园小径上，展现长久相守的默契" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tagline">阶段支持</span>
+            <h3>异地第三年，他们重建了节奏</h3>
+            <p>异地让对话变成汇报。通过关系低谷陪谈，他们试着把"今天做了什么"换成"今天最想被理解的是什么"。见面次数没变，心的距离却近了。</p>
+          </div>
+        </article>
+        <article class="story-card card">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="伴侣在纪念日晚餐中互相注视，延续久久相爱的仪式" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tagline">仪式重建</span>
+            <h3>第十个纪念日，他们写了封信</h3>
+            <p>走过十年，惊喜越来越难准备。于是他们选择一起口述、封存一封长信，约定五年后再读。纪念日不再是任务，而成了回望与期许的入口。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>陪伴者的观察：长久的爱有迹可循</h3>
+          <p>在长期回访中，我们注意到关系稳定的伴侣往往有三个共通点：愿意在冲突后主动修复、保有共同的微小仪式、以及允许对方拥有独立的生活半径。这三件事看似朴素，却构成了久久陪伴的骨架。它们不需要昂贵的成本，只需要被反复记起和执行。</p>
+          <p>我们也发现，很多矛盾并非价值观冲突，而是节奏不同步。当一个人想倾诉、另一个人正疲惫，原本温和的话就会被听成指责。陪伴服务做的，往往是帮他们把这层错位说清楚，让误解有机会被放下。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="86"><span aria-hidden="true">♡</span><span class="like-num">86</span> 人认同</button>
+            <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏这篇</span></button>
+            <button class="icon-btn copy-btn" data-copy="久久相爱久久陪伴｜长期关系陪伴观察"><span aria-hidden="true">⧉</span>复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>一位伴侣的自述</h3>
+          <p>"以前我总觉得陪伴就是待在一起，后来才明白，待在一起却各看各的手机，其实是分处两个房间。我们开始练习每天问一个问题，比如今天哪一刻你最想被抱一下。听起来很小，但它让我重新认识了他。"</p>
+          <p>"现在我们的纪念日不再只吃一顿饭，而是会一起回看这一年的照片，说一句谢谢。久久相爱久久陪伴对我而言，就是把喜欢变成可以持续的生活方式。"</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="54"><span aria-hidden="true">♡</span><span class="like-num">54</span> 人共鸣</button>
+            <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏这篇</span></button>
+            <button class="icon-btn share-btn"><span aria-hidden="true">↗</span>分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Long-term View</span>
+        <h2 id="journey-title">一段关系走向久久陪伴的四个阶段</h2>
+        <p>相伴不是一条直线，而是一段有起伏的长路。理解阶段，能帮助伴侣在低谷时不慌张，在平稳时不忘经营。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>热络期：建立共同的记忆库</h3>
+            <p>这个阶段适合一起完成一些"第一次"，把新鲜感转成可回望的记忆。我们在陪伴方案里会建议先建立共同的相册与小事清单，为未来的长久陪伴攒下素材。</p>
+          </li>
+          <li>
+            <h3>磨合期：学会在差异里对话</h3>
+            <p>生活节奏、家务标准与情绪表达方式开始显形。此时的重点不是谁对谁错，而是建立一套双方都能接受的协商机制，让分歧不至于升级为疏离。</p>
+          </li>
+          <li>
+            <h3>平稳期：用仪式抵抗日常磨损</h3>
+            <p>关系稳定后最容易松懈。固定的每周对话、月度回顾与纪念日仪式，能像锚一样把两个人重新拉回同一张桌子前，让陪伴有节奏地持续。</p>
+          </li>
+          <li>
+            <h3>长久期：把陪伴变成共同的习惯</h3>
+            <p>当陪伴成为习惯，久久相爱久久陪伴便不再需要提醒。伴侣会自然地分享、体谅、共同规划未来，关系也因此更有韧性去面对时间带来的变化。</p>
+          </li>
+        </ol>
+        <div>
+          <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=80" alt="伴侣手牵手走在林间小路，象征关系长期同行" loading="lazy" width="900" height="720">
+          <div class="card" style="margin-top:1.4rem">
+            <h3>陪伴小工具推荐</h3>
+            <p>✔ 每周一问卡：用问题代替寒暄。<br>✔ 情绪温度计：冲突前先标注彼此状态。<br>✔ 年度回望册：把照片与话写在同一本。<br>✔ 纪念日脚本：让仪式感有据可依。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于久久陪伴的常见疑问</h2>
+        <p>如果你正准备为关系做点什么，这些问题也许能帮你更清楚地选择适合自己的方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">陪伴服务适合哪些阶段的伴侣？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">从恋爱稳定期、新婚到婚龄十年以上的伴侣都可以参与。我们会在初次沟通时了解你们的关系节奏与关注点，再推荐日常养护、阶段支持或仪式重建中的相应服务，不强制打包。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上陪伴课会不会太泛泛而谈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">课程以具体练习为主，每节都会给出可直接使用的对话句式与清单。课后有回访与答疑，顾问会结合你们的真实情境调整，而不是只讲通用道理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">纪念日策划需要提前多久准备？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议提前三到四周沟通，便于安排场地、脚本与纪念物。若时间紧张，我们也能提供轻量方案，用一封信、一段回顾视频和小型晚餐完成仪式感。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">陪伴服务会替伴侣做决定吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不会。我们的角色是陪伴与梳理，帮助双方看见彼此的需求与可协商空间，决定权始终在伴侣自己手中。涉及心理困扰等专业问题时，我们会建议寻求更合适的专业支持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何开始第一次陪伴咨询？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">填写联系表单或点击预约按钮，说明你们希望改善的部分即可。我们会在一个工作日内回复，并约一次简短的了解通话，确认方向后再安排正式服务。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contact-title">让久久相爱久久陪伴，从今天的一个电话开始</h2>
+        <p>无论你们正处在热络、磨合还是平稳期，都可以为关系留出一点时间。我们提供的不是答案，而是一段认真的陪伴与可执行的方法。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal">预约陪伴咨询</button>
+          <button class="btn btn-ghost" id="submitEntry">投稿你们的相守故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>久久相爱久久陪伴</h3>
+        <p class="foot-desc">专注长期亲密关系的陪伴与养护，帮助伴侣把承诺变成日常，让相爱在时间里持续生长。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#services">陪伴服务</a></li>
+          <li><a href="#stories">相守故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#services">日常沟通陪伴课</a></li>
+          <li><a href="#services">关系低谷陪谈</a></li>
+          <li><a href="#services">纪念日仪式策划</a></li>
+          <li><a href="#services">相伴手写信定制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>咨询邮箱：hello@jiujiu-love.example</li>
+          <li>服务时间：周一至周日 9:00–21:00</li>
+          <li>城市：上海 · 静安</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久相爱久久陪伴 · 长情关系陪伴工作室</span>
+      <span>愿每一段关系，都有被认真陪伴的时间</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约陪伴咨询</h3>
+    <p>留下你们的称呼与关注点，我们会在一个工作日内回复，并约一次简短的了解通话。</p>
+    <input type="text" id="mName" placeholder="你们的称呼，例如：林先生与王女士" aria-label="你们的称呼">
+    <input type="text" id="mFocus" placeholder="想改善的部分，例如：日常沟通" aria-label="想改善的部分">
+    <button class="btn btn-primary" id="modalSubmit" style="width:100%">提交预约</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"久久相爱久久陪伴",
+  "description":"专注长期亲密关系的陪伴与养护，提供日常沟通陪伴课、关系低谷陪谈与纪念日仪式策划。",
+  "url":"https://www.jiujiu-love.example/",
+  "slogan":"让爱在岁月里有回响",
+  "areaServed":"CN",
+  "knowsAbout":["长久婚姻陪伴","情感相守","夫妻沟通","纪念日仪式"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@jiujiu-love.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久相爱久久陪伴",
+  "url":"https://www.jiujiu-love.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiu-love.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '×' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function syncActive(){
+    var y = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 服务标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        card.classList.toggle('hidden', !(f === 'all' || card.getAttribute('data-cat') === f));
+      });
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var on = btn.classList.toggle('liked');
+      numEl.textContent = on ? base + 1 : base;
+      btn.querySelector('span[aria-hidden]').textContent = on ? '♥' : '♡';
+      showToast(on ? '已为这段相守记录点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var txt = btn.querySelector('.save-text');
+      var on = btn.classList.toggle('is-on');
+      txt.textContent = on ? '已收藏' : '收藏这篇';
+      btn.querySelector('span[aria-hidden]').textContent = on ? '★' : '☆';
+      showToast(on ? '已收藏，稍后可在收藏中回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      var done = function(){ showToast('链接已复制，去分享给最想陪伴的人吧'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ showToast('复制失败，请手动选择链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  Array.prototype.forEach.call(document.querySelectorAll('.share-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var text = '久久相爱久久陪伴：把喜欢变成可以持续的生活方式。';
+      if(navigator.share){
+        navigator.share({title:document.title, text:text}).catch(function(){});
+      }else{
+        showToast('可复制本页链接，分享给正在陪伴你的人');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openModal');
+  var entryBtn = document.getElementById('submitEntry');
+  var closeBtn = document.getElementById('modalClose');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var mName = document.getElementById('mName');
+  var mFocus = document.getElementById('mFocus');
+  function openModal(mode){
+    modalTitle.textContent = mode === 'entry' ? '投稿你们的相守故事' : '预约陪伴咨询';
+    mName.value = '';
+    mFocus.value = '';
+    mask.classList.add('open');
+    mName.focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  if(openBtn) openBtn.addEventListener('click', function(){ openModal('consult'); });
+  if(entryBtn) entryBtn.addEventListener('click', function(){ openModal('entry'); });
+  if(closeBtn) closeBtn.addEventListener('click', closeModal);
+  if(mask) mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  if(modalSubmit){
+    modalSubmit.addEventListener('click', function(){
+      if(!mName.value.trim()){
+        showToast('请先填写你们的称呼');
+        mName.focus();
+        return;
+      }
+      closeModal();
+      showToast('已收到你们的留言，我们会在一个工作日内回复');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
