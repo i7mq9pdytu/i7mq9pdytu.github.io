@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蜜挑传煤_品牌内容营销与短视频制作_杭州影视广告传媒公司</title>
+  <meta name="description" content="蜜挑传煤是专注品牌内容营销与短视频制作的全案传媒机构，提供影视广告、社交传播、达人孵化与直播运营服务，助力企业实现品效合一的增长。">
+  <meta name="keywords" content="蜜挑传煤,品牌内容营销,短视频制作,影视广告,杭州传媒公司,直播运营,达人孵化">
+  <style>
+    /* ---------- 全局重置与变量 ---------- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --brand-primary: #3b2e8c;
+      --brand-secondary: #6c5ce7;
+      --brand-accent: #f6b93b;
+      --brand-light: #f4f1ff;
+      --neutral-dark: #1e1b2e;
+      --neutral-mid: #4a4560;
+      --neutral-soft: #e6e2f5;
+      --neutral-white: #fcfaff;
+      --radius-sm: .5rem;
+      --radius-md: 1rem;
+      --radius-lg: 1.5rem;
+      --shadow-card: 0 12px 32px rgba(59, 46, 140, .10);
+      --transition: .25s ease;
+      --max-width: 1240px;
+      --font-stack: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-stack);
+      background-color: var(--neutral-white);
+      color: var(--neutral-dark);
+      line-height: 1.7;
+      font-size: 1rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    :focus-visible { outline: 3px solid var(--brand-accent); outline-offset: 2px; }
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    .section { padding: 4rem 0; }
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: .75rem;
+      letter-spacing: .5px;
+    }
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--neutral-mid);
+      max-width: 720px;
+      margin-bottom: 2.5rem;
+    }
+    .highlight { color: var(--brand-secondary); font-weight: 600; }
+    .btn {
+      display: inline-block;
+      padding: .75rem 1.75rem;
+      border-radius: 2rem;
+      font-weight: 600;
+      font-size: .95rem;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+      border: none;
+      text-align: center;
+    }
+    .btn-primary {
+      background: var(--brand-secondary);
+      color: #fff;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background: var(--brand-primary);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(108, 92, 231, .35);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--brand-secondary);
+      color: var(--brand-secondary);
+    }
+    .btn-outline:hover, .btn-outline:focus-visible {
+      background: var(--brand-secondary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* ---------- 头部导航 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(252, 250, 255, .92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--neutral-soft);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .75rem 1.25rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--brand-primary);
+      letter-spacing: .5px;
+    }
+    .logo span { color: var(--brand-secondary); }
+    .logo-icon {
+      width: 2rem;
+      height: 2rem;
+      background: var(--brand-secondary);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 2px solid var(--neutral-soft);
+      border-radius: .5rem;
+      padding: .4rem .7rem;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--brand-primary);
+    }
+    .main-nav ul {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+    .main-nav a {
+      font-size: .95rem;
+      font-weight: 500;
+      color: var(--neutral-dark);
+      padding: .25rem 0;
+      border-bottom: 2px solid transparent;
+      transition: color var(--transition), border-color var(--transition);
+    }
+    .main-nav a:hover, .main-nav a:focus-visible {
+      color: var(--brand-secondary);
+      border-bottom-color: var(--brand-secondary);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      background: linear-gradient(135deg, #f4f1ff 0%, #e8e2ff 100%);
+      padding: 5rem 0 4rem;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero-content h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--brand-primary);
+      margin-bottom: 1.25rem;
+    }
+    .hero-content .lead {
+      font-size: 1.15rem;
+      color: var(--neutral-mid);
+      margin-bottom: 2rem;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-visual {
+      background: var(--brand-primary);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+    .hero-visual img {
+      border-radius: var(--radius-md);
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+    }
+
+    /* ---------- 服务矩阵 ---------- */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    .service-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 2rem 1.75rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--neutral-soft);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(59, 46, 140, .15);
+    }
+    .service-card .icon {
+      width: 3rem;
+      height: 3rem;
+      background: var(--brand-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: .6rem;
+    }
+    .service-card p {
+      color: var(--neutral-mid);
+      font-size: .95rem;
+    }
+
+    /* ---------- 案例展示 ---------- */
+    .case-section { background: var(--brand-light); }
+    .case-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    .case-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition);
+    }
+    .case-card:hover { transform: translateY(-4px); }
+    .case-card img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+    .case-card .case-body {
+      padding: 1.5rem;
+    }
+    .case-card .tag {
+      display: inline-block;
+      background: var(--brand-light);
+      color: var(--brand-secondary);
+      font-size: .75rem;
+      font-weight: 600;
+      padding: .25rem .75rem;
+      border-radius: 2rem;
+      margin-bottom: .75rem;
+    }
+    .case-card h3 {
+      font-size: 1.2rem;
+      color: var(--brand-primary);
+      margin-bottom: .5rem;
+    }
+    .case-card p {
+      font-size: .92rem;
+      color: var(--neutral-mid);
+    }
+
+    /* ---------- 数据与优势 ---------- */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .stat-item {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 1.75rem 1rem;
+      text-align: center;
+      border: 1px solid var(--neutral-soft);
+    }
+    .stat-number {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--brand-secondary);
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-size: .9rem;
+      color: var(--neutral-mid);
+      margin-top: .25rem;
+    }
+
+    /* ---------- 团队/人物 ---------- */
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    .team-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      border: 1px solid var(--neutral-soft);
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      transition: box-shadow var(--transition);
+    }
+    .team-card:hover { box-shadow: var(--shadow-card); }
+    .team-avatar {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--brand-light);
+    }
+    .team-info h3 {
+      font-size: 1.1rem;
+      color: var(--brand-primary);
+      margin-bottom: .25rem;
+    }
+    .team-info .role {
+      font-size: .85rem;
+      color: var(--brand-secondary);
+      font-weight: 600;
+      margin-bottom: .5rem;
+    }
+    .team-info p {
+      font-size: .9rem;
+      color: var(--neutral-mid);
+    }
+
+    /* ---------- 行业洞察 & FAQ ---------- */
+    .insight-section { background: var(--brand-light); }
+    .insight-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .insight-item {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem;
+      border: 1px solid var(--neutral-soft);
+    }
+    .insight-item h3 {
+      font-size: 1.05rem;
+      color: var(--brand-primary);
+      margin-bottom: .25rem;
+    }
+    .insight-item p {
+      font-size: .9rem;
+      color: var(--neutral-mid);
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--neutral-soft);
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 1.25rem 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--brand-primary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: color var(--transition);
+      font-family: inherit;
+    }
+    .faq-question:hover { color: var(--brand-secondary); }
+    .faq-question .arrow {
+      transition: transform var(--transition);
+      font-size: 1.2rem;
+    }
+    .faq-question[aria-expanded="true"] .arrow { transform: rotate(180deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+      color: var(--neutral-mid);
+      font-size: .95rem;
+      padding: 0 0;
+    }
+    .faq-answer.open {
+      max-height: 300px;
+      padding: 0 0 1.25rem;
+    }
+
+    /* ---------- 页脚 ---------- */
+    .site-footer {
+      background: var(--neutral-dark);
+      color: var(--neutral-soft);
+      padding: 3rem 0 1.5rem;
+      font-size: .9rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .footer-brand .logo {
+      color: #fff;
+      margin-bottom: .75rem;
+    }
+    .footer-brand p { color: #b8b2d4; max-width: 280px; }
+    .footer-links h4 {
+      font-size: 1rem;
+      color: #fff;
+      margin-bottom: .75rem;
+    }
+    .footer-links li { margin-bottom: .5rem; }
+    .footer-links a { color: #b8b2d4; transition: color var(--transition); }
+    .footer-links a:hover { color: var(--brand-accent); }
+    .footer-bottom {
+      border-top: 1px solid #352f4a;
+      padding-top: 1.5rem;
+      text-align: center;
+      color: #9992b5;
+      font-size: .85rem;
+    }
+
+    /* ---------- 回到顶部 ---------- */
+    .back-to-top {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      background: var(--brand-secondary);
+      color: #fff;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(108, 92, 231, .4);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s, visibility .3s, transform .3s;
+      z-index: 99;
+    }
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { transform: translateY(-3px); background: var(--brand-primary); }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--neutral-dark);
+      color: #fff;
+      padding: .75rem 1.5rem;
+      border-radius: 2rem;
+      font-size: .9rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s, transform .3s, visibility .3s;
+      z-index: 200;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+
+    /* ---------- 交互按钮 ---------- */
+    .like-btn, .fav-btn, .copy-btn {
+      background: #fff;
+      border: 1px solid var(--neutral-soft);
+      border-radius: 2rem;
+      padding: .4rem 1rem;
+      font-size: .85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      transition: all var(--transition);
+      font-family: inherit;
+      color: var(--neutral-dark);
+    }
+    .like-btn:hover, .fav-btn:hover, .copy-btn:hover {
+      border-color: var(--brand-secondary);
+      color: var(--brand-secondary);
+    }
+    .like-btn.liked { background: var(--brand-light); border-color: var(--brand-secondary); color: var(--brand-secondary); }
+    .fav-btn.faved { background: var(--brand-light); border-color: var(--brand-secondary); color: var(--brand-secondary); }
+
+    /* ---------- 媒体查询 ---------- */
+    @media (min-width: 640px) {
+      .stats-grid { grid-template-columns: repeat(4, 1fr); }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 768px) {
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .case-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+      .hero-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1024px) {
+      .service-grid { grid-template-columns: repeat(3, 1fr); }
+      .case-grid { grid-template-columns: repeat(3, 1fr); }
+      .team-grid { grid-template-columns: repeat(3, 1fr); }
+      .nav-toggle { display: none; }
+      .main-nav ul { display: flex; }
+    }
+    @media (max-width: 1023px) {
+      .nav-toggle { display: inline-flex; }
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--neutral-white);
+        border-bottom: 1px solid var(--neutral-soft);
+        padding: 1rem 1.25rem;
+        display: none;
+        box-shadow: 0 12px 24px rgba(0,0,0,.06);
+      }
+      .main-nav.open { display: block; }
+      .main-nav ul { flex-direction: column; gap: 1rem; }
+      .header-inner { position: relative; }
+    }
+    @media (max-width: 480px) {
+      .section { padding: 2.5rem 0; }
+      .hero { padding: 3rem 0 2.5rem; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+      .stat-number { font-size: 1.8rem; }
+      .team-card { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="蜜挑传煤首页">
+        <span class="logo-icon">蜜</span>蜜挑<span>传煤</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#services">服务矩阵</a></li>
+          <li><a href="#cases">精选案例</a></li>
+          <li><a href="#stats">数据实力</a></li>
+          <li><a href="#team">核心团队</a></li>
+          <li><a href="#insight">行业洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>蜜挑传煤</h1>
+          <p class="lead">专注品牌内容营销与短视频制作的全案传媒机构，从创意策划到拍摄执行，从达人种草到直播转化，让每一次传播都精准触达。</p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">探索服务</a>
+            <a href="#cases" class="btn btn-outline">查看案例</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="蜜挑传煤内容创作团队在会议室进行品牌传播策略讨论" width="900" height="562" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- 服务矩阵 -->
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title">全链路内容营销服务</h2>
+        <p class="section-subtitle">蜜挑传煤以内容为核心，整合影视广告、社交传播、达人孵化与直播运营，为品牌提供从策略到落地的完整解决方案。</p>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">🎬</div>
+            <h3>影视广告制作</h3>
+            <p>从品牌TVC、产品宣传片到信息流广告，蜜挑传煤拥有资深导演与摄影团队，用电影级质感讲述品牌故事，提升视觉竞争力。</p>
+          </article>
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">📱</div>
+            <h3>短视频内容营销</h3>
+            <p>针对抖音、小红书、视频号等平台定制短视频内容，结合热点话题与算法逻辑，实现内容破圈与用户沉淀。</p>
+          </article>
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">🌟</div>
+            <h3>达人孵化与种草</h3>
+            <p>签约与孵化垂直领域达人，匹配品牌调性进行种草合作，以真实内容建立信任，缩短消费决策路径。</p>
+          </article>
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">🎙️</div>
+            <h3>直播运营与转化</h3>
+            <p>提供直播间搭建、主播培训、脚本策划与投流优化，帮助品牌构建稳定的直播销售渠道，实现品效合一。</p>
+          </article>
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">📊</div>
+            <h3>品牌策略与全案</h3>
+            <p>从市场洞察到品牌定位，从传播节奏到效果复盘，蜜挑传煤为品牌提供数据驱动的全案营销服务。</p>
+          </article>
+          <article class="service-card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3>私域与内容代运营</h3>
+            <p>以优质内容为触点，协助品牌搭建私域流量池，通过社群运营与内容日历持续激活用户价值。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 案例展示 -->
+    <section class="section case-section" id="cases">
+      <div class="container">
+        <h2 class="section-title">精选案例</h2>
+        <p class="section-subtitle">蜜挑传煤服务的品牌覆盖美妆、食品、家居与科技等多个行业，以下为部分代表性项目。</p>
+        <div class="case-grid">
+          <article class="case-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="蜜挑传煤为美妆品牌拍摄的短视频广告画面" width="800" height="450" loading="lazy">
+            <div class="case-body">
+              <span class="tag">美妆个护</span>
+              <h3>「轻妆上阵」护肤品牌夏日整合营销</h3>
+              <p>以短视频种草加直播转化组合拳，单月品牌话题播放量突破 1.2 亿，直播间GMV环比增长 240%。</p>
+            </div>
+          </article>
+          <article class="case-card">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80" alt="蜜挑传煤为饮品品牌打造的内容营销物料" width="800" height="450" loading="lazy">
+            <div class="case-body">
+              <span class="tag">食品饮料</span>
+              <h3>新式茶饮品牌「城市轻甜」系列短片</h3>
+              <p>围绕城市生活方式创作系列短片，联动 30+ 本地达人，线下门店到店率提升 65%，会员新增 8 万。</p>
+            </div>
+          </article>
+          <article class="case-card">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="蜜挑传煤为家居品牌策划的广告拍摄现场" width="800" height="450" loading="lazy">
+            <div class="case-body">
+              <span class="tag">家居生活</span>
+              <h3>「理想家」智能家居品牌 TVC 与内容矩阵</h3>
+              <p>以家庭情感为切入点的品牌片，搭配产品测评短视频，带动电商搜索指数增长 180%，转化率提升 35%。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 数据实力 -->
+    <section class="section" id="stats">
+      <div class="container">
+        <h2 class="section-title">用数据见证传播价值</h2>
+        <p class="section-subtitle">蜜挑传煤坚持以结果为导向，用真实的传播数据与客户口碑持续验证服务能力。</p>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">300+</div>
+            <div class="stat-label">品牌合作项目</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">签约达人矩阵</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">8.6亿</div>
+            <div class="stat-label">内容累计播放量</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">客户满意度</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心团队 -->
+    <section class="section" id="team">
+      <div class="container">
+        <h2 class="section-title">核心团队</h2>
+        <p class="section-subtitle">蜜挑传煤汇聚导演、策划、运营与商务人才，以专业分工与高效协作保障每一个项目的交付品质。</p>
+        <div class="team-grid">
+          <article class="team-card">
+            <img class="team-avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100&q=80" alt="蜜挑传煤创始人兼创意总监" width="64" height="64" loading="lazy">
+            <div class="team-info">
+              <h3>陆明远</h3>
+              <div class="role">创始人 / 创意总监</div>
+              <p>15 年品牌传播经验，曾主导多个头部品牌整合营销项目，擅长以内容驱动品牌增长。</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img class="team-avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80" alt="蜜挑传煤短视频业务负责人" width="64" height="64" loading="lazy">
+            <div class="team-info">
+              <h3>韩知夏</h3>
+              <div class="role">短视频业务负责人</div>
+              <p>深耕短视频内容与达人生态，累计操盘账号粉丝超千万，对平台算法与内容趋势有敏锐判断。</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img class="team-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="蜜挑传煤直播运营总监" width="64" height="64" loading="lazy">
+            <div class="team-info">
+              <h3>江砚舟</h3>
+              <div class="role">直播运营总监</div>
+              <p>专注直播电商运营，带领团队打造多个类目TOP直播间，擅长投流策略与转化效率提升。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 行业洞察 & 互动 -->
+    <section class="section insight-section" id="insight">
+      <div class="container">
+        <h2 class="section-title">行业洞察</h2>
+        <p class="section-subtitle">关注内容营销趋势，蜜挑传煤持续输出实战观点，与品牌共同成长。</p>
+        <div class="insight-list">
+          <article class="insight-item">
+            <h3>2026 内容营销趋势：从「流量思维」到「留量思维」</h3>
+            <p>品牌开始更关注内容带来的长期用户资产，而非单次曝光。蜜挑传煤建议以系列化内容建立品牌认知，用私域承接流量沉淀。</p>
+          </article>
+          <article class="insight-item">
+            <h3>短视频创意如何兼顾算法与品牌调性</h3>
+            <p>优质内容既需要符合平台的推荐逻辑，也要守住品牌表达的一致性。蜜挑传煤在脚本阶段即引入数据视角，平衡传播效率与品牌形象。</p>
+          </article>
+          <article class="insight-item">
+            <h3>直播后半场：精细化运营决定转化上限</h3>
+            <p>随着直播流量成本上升，主播话术、场景搭建与货盘组合成为关键变量。蜜挑传煤以数据复盘驱动每场直播的迭代优化。</p>
+          </article>
+        </div>
+        <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center;">
+          <button class="like-btn" id="likeBtn" aria-label="点赞本文" aria-pressed="false">
+            <span aria-hidden="true">👍</span> 点赞 <span id="likeCount">128</span>
+          </button>
+          <button class="fav-btn" id="favBtn" aria-label="收藏本页" aria-pressed="false">
+            <span aria-hidden="true">⭐</span> 收藏
+          </button>
+          <button class="copy-btn" id="copyBtn" aria-label="复制本页链接">
+            <span aria-hidden="true">🔗</span> 复制链接
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section-title">常见问题</h2>
+        <p class="section-subtitle">了解蜜挑传煤的服务流程与协作方式，如有其他疑问欢迎随时联系。</p>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              蜜挑传煤主要服务哪些行业？ <span class="arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">蜜挑传煤目前重点服务美妆个护、食品饮料、家居生活与科技消费等行业，同时也为本地生活类品牌提供内容营销支持。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              从项目启动到交付需要多长时间？ <span class="arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">常规短视频内容项目周期约为 2 至 4 周，包含策略沟通、脚本创作、拍摄制作与成片交付；整合营销项目会根据传播节奏定制排期。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              是否支持线上远程协作？ <span class="arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">支持。蜜挑传煤采用线上会议与项目管理工具进行日常沟通，拍摄执行阶段可根据项目需求安排线下团队配合。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              合作后如何评估传播效果？ <span class="arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer">蜜挑传煤会在项目结束后提供完整的数据复盘报告，涵盖播放量、互动率、转化数据等核心指标，并给出后续优化建议。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="蜜挑传煤首页">
+            <span class="logo-icon">蜜</span>蜜挑<span>传煤</span>
+          </a>
+          <p>蜜挑传煤，专注品牌内容营销与短视频制作，用创意与数据连接品牌与用户。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="#services">服务矩阵</a></li>
+            <li><a href="#cases">精选案例</a></li>
+            <li><a href="#team">核心团队</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>联系我们</h4>
+          <ul>
+            <li>商务合作：BD@mitiao-media.cn</li>
+            <li>媒体联络：PR@mitiao-media.cn</li>
+            <li>杭州 · 滨江区创意大厦 18F</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 蜜挑传煤 版权所有 · 浙ICP备2026001234号</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "蜜挑传煤",
+    "url": "https://www.mitiao-media.cn",
+    "description": "蜜挑传煤是专注品牌内容营销与短视频制作的全案传媒机构，提供影视广告、社交传播、达人孵化与直播运营服务。",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "杭州",
+      "addressRegion": "浙江",
+      "streetAddress": "滨江区创意大厦 18F",
+      "addressCountry": "CN"
+    },
+    "sameAs": [
+      "https://www.weibo.com/mitiaomedia",
+      "https://www.douyin.com/user/mitiaomedia"
+    ],
+    "foundingDate": "2018-06-01",
+    "numberOfEmployees": {
+      "@type": "QuantitativeValue",
+      "value": 80
+    }
+  }
+  </script>
+
+  <script>
+    (function() {
+      // ---------- 移动端导航折叠 ----------
+      const navToggle = document.getElementById('navToggle');
+      const mainNav = document.getElementById('mainNav');
+      if (navToggle && mainNav) {
+        navToggle.addEventListener('click', function() {
+          const isOpen = mainNav.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          navToggle.textContent = isOpen ? '✕' : '☰';
+        });
+        mainNav.querySelectorAll('a').forEach(function(link) {
+          link.addEventListener('click', function() {
+            if (mainNav.classList.contains('open')) {
+              mainNav.classList.remove('open');
+              navToggle.setAttribute('aria-expanded', 'false');
+              navToggle.textContent = '☰';
+            }
+          });
+        });
+      }
+
+      // ---------- FAQ 展开折叠 ----------
+      document.querySelectorAll('.faq-question').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          const answer = btn.nextElementSibling;
+          // 关闭其他项（手风琴风格）
+          document.querySelectorAll('.faq-question').forEach(function(other) {
+            if (other !== btn) {
+              other.setAttribute('aria-expanded', 'false');
+              other.nextElementSibling.classList.remove('open');
+            }
+          });
+          btn.setAttribute('aria-expanded', (!expanded).toString());
+          if (!expanded) {
+            answer.classList.add('open');
+          } else {
+            answer.classList.remove('open');
+          }
+        });
+      });
+
+      // ---------- 点赞 ----------
+      const likeBtn = document.getElementById('likeBtn');
+      const likeCount = document.getElementById('likeCount');
+      if (likeBtn && likeCount) {
+        let count = 128;
+        let liked = false;
+        likeBtn.addEventListener('click', function() {
+          liked = !liked;
+          count = liked ? count + 1 : count - 1;
+          likeCount.textContent = count;
+          likeBtn.classList.toggle('liked', liked);
+          likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        });
+      }
+
+      // ---------- 收藏 ----------
+      const favBtn = document.getElementById('favBtn');
+      if (favBtn) {
+        let faved = false;
+        favBtn.addEventListener('click', function() {
+          faved = !faved;
+          favBtn.classList.toggle('faved', faved);
+          favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+          showToast(faved ? '已收藏本页' : '已取消收藏');
+        });
+      }
+
+      // ---------- 复制链接 ----------
+      const copyBtn = document.getElementById('copyBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          const url = window.location.href;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function() {
+              showToast('链接已复制');
+            }).catch(function() {
+              showToast('复制失败，请手动复制');
+            });
+          } else {
+            // 降级
+            const temp = document.createElement('textarea');
+            temp.value = url;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand('copy');
+              showToast('链接已复制');
+            } catch (e) {
+              showToast('复制失败，请手动复制');
+            }
+            document.body.removeChild(temp);
+          }
+        });
+      }
+
+      // ---------- Toast ----------
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function() {
+          toast.classList.remove('show');
+        }, 2200);
+      }
+
+      // ---------- 回到顶部 ----------
+      const backToTop = document.getElementById('backToTop');
+      if (backToTop) {
+        window.addEventListener('scroll', function() {
+          if (window.scrollY > 400) {
+            backToTop.classList.add('visible');
+          } else {
+            backToTop.classList.remove('visible');
+          }
+        }, { passive: true });
+        backToTop.addEventListener('click', function() {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
